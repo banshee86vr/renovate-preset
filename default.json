@@ -9,6 +9,9 @@
   "prConcurrentLimit": 1,
   "separateMajorMinor": false,
   "minimumReleaseAge": "2 days",
+  "vulnerabilityAlerts": {
+    "enabled": true
+  },
   "hostRules": [
     {
       "matchHost": "npm.pkg.github.com",
@@ -18,7 +21,7 @@
   ],
   "packageRules": [
     {
-      "description": "No PRs for patch-only updates; minor and major only",
+      "description": "No PRs for patch-only updates, except security fixes (vulnerabilityAlerts)",
       "matchUpdateTypes": ["patch"],
       "enabled": false
     }
